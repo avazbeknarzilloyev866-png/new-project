@@ -1,0 +1,19 @@
+.inspiration {
+    background-color: #FCF8F3;
+    padding: 44px 0 44px 100px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+    &__info {
+        flex: 0 0 420px;
+        h1 { font-size: 40px; color: #3A3A3A; }
+    }
+
+    &__slider {
+        display: flex;
+        gap: 24px;
+        .slider__item img { width: 400px; height: 580px; object-fit: cover; }
+        .slider__label { background: rgba(255, 255, 255, 0.72); backdrop-filter: blur(3px); padding: 32px; }
+    }
+}

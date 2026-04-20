@@ -1,0 +1,14 @@
+.footer {
+    padding: 80px 5% 38px 5%;
+    border-top: 1px solid rgba(0, 0, 0, 0.17);
+
+    &__container { display: flex; justify-content: space-between; flex-wrap: wrap; }
+    &__logo { font-size: 24px; font-weight: 700; margin-bottom: 42px; }
+    &__nav { display: flex; gap: 140px; }
+    
+    .newsletter__form {
+        display: flex; gap: 11px;
+        input { border: none; border-bottom: 1px solid #000; outline: none; }
+        button { background: none; border: none; border-bottom: 1px solid #000; font-weight: 600; cursor: pointer; }
+    }
+}

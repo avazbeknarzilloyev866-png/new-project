@@ -1,0 +1,33 @@
+.hero {
+    height: calc(100vh - 100px); 
+    background-image: url("../img/logoimage.jpg"); 
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; 
+    padding-right: 5%;
+
+    &__content {
+        background-color: $bg-light;
+        padding: 62px 40px 37px 40px;
+        max-width: 640px;
+        border-radius: 10px;
+        margin-right: 50px;
+
+        h6 { letter-spacing: 3px; font-weight: 600; font-size: 16px; margin-bottom: 4px; }
+        h1 { font-size: 52px; color: $primary-color; line-height: 65px; margin-bottom: 17px; }
+        p { font-size: 18px; color: $text-dark; margin-bottom: 46px; }
+
+        .btn-buy {
+            background-color: $primary-color;
+            color: #fff;
+            border: none;
+            padding: 25px 72px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+            &:hover { background-color: darken($primary-color, 10%); }
+        }
+    }
+}

@@ -1,0 +1,145 @@
+@media (max-width: 1024px) {
+    .header {
+        padding: 20px 30px;
+
+        .navbar {
+            gap: 30px;
+        }
+
+        .icons {
+            gap: 20px;
+        }
+    }
+
+    .hero {
+        justify-content: center;
+        padding-right: 0;
+
+        &__content {
+            margin-right: 0;
+            max-width: 80%;
+        }
+    }
+
+    .inspiration {
+        flex-direction: column;
+        padding: 40px 5%;
+
+        &__info {
+            flex: 1;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        &__slider {
+            width: 100%;
+
+            .slider__item img {
+                width: 100%;
+                height: 450px;
+            }
+        }
+    }
+
+    .footer__nav {
+        gap: 50px;
+    }
+}
+
+// Kichik planshetlar va mobil telefonlar uchun (max-width: 768px)
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 20px;
+
+        .logo img {
+            width: 200px;
+        }
+
+        .navbar {
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+    }
+
+    .hero__content {
+        h1 {
+            font-size: 36px;
+            line-height: 45px;
+        }
+
+        p {
+            font-size: 16px;
+        }
+
+        .btn-buy {
+            padding: 15px 40px;
+        }
+    }
+
+    .range__grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .products__grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+
+    .footer__container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer__nav {
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+    }
+
+    .newsletter__form {
+        flex-direction: column;
+
+        input {
+            width: 100%;
+        }
+    }
+}
+
+// Smartfonlar uchun (max-width: 480px)
+@media (max-width: 480px) {
+    .header {
+        padding: 15px;
+
+        .navbar a {
+            font-size: 14px;
+        }
+
+        .icons {
+            font-size: 18px;
+            gap: 15px;
+        }
+    }
+
+    .hero__content {
+        padding: 30px 20px;
+
+        h1 {
+            font-size: 28px;
+            line-height: 35px;
+        }
+    }
+
+    .products__title,
+    .range__header h2,
+    .inspiration__info h1 {
+        font-size: 24px;
+    }
+
+    .furniture-gallery img {
+        width: 100%;
+        height: auto;
+    }
+}
